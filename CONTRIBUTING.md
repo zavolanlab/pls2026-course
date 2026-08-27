@@ -1,8 +1,8 @@
 # Proposing a change to the Data Contract
 
-This repository holds the specification documents for *Programming for Life Sciences* — nothing
-else. No code, no data, no student projects. In Week 12 each cross-track pair proposes one change to
-the **Data Contract** here.
+This repository holds one document: the **Data Contract** that connects the two project tracks. No
+code, no data, no student projects, and none of the other course specifications — those are on
+ADAM. In Week 12 each cross-track pair proposes one change to the contract here.
 
 ## What to do
 
@@ -15,7 +15,7 @@ The change is one file, so the web editor is the fastest route:
 GitHub creates the fork and the branch for you. If you prefer the command line:
 
 ```bash
-gh repo fork <this-repo> --clone
+gh repo fork zavolanlab/pls2026-course --clone
 cd pls2026-course
 git switch -c contract-<short-name-for-your-change>
 # edit 00_data_contract.md, and nothing else
@@ -26,6 +26,10 @@ gh pr create --fill
 
 **Your project repository is not involved.** A pull request proposes a diff: edit one file here, and
 the proposal is one file, however large your own project has become.
+
+Your pull request comes from a fork, so its checks will sit unstarted until one of us presses
+**Approve and run workflows**. That is normal and does not mean anything is wrong; the review can
+start immediately.
 
 ## What a good proposal says
 
